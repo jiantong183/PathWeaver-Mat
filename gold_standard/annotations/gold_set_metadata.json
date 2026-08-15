@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1",
+  "source_run": "runs/hybrid-mineru-demo",
+  "profile_id": "solid_electrolyte_ion_migration",
+  "profile_sha256": "0a07648ce650478e7c13d594298259db729adc067884346761bcb6ef5d0f0cd7",
+  "config_sha256": "4db63c35eafd0d1853c4edc678b58a08029d0122ca57993677ef61b93167ae99",
+  "corpus_sha256": "eb6d782c9363644940856f9518d47cae95bedefb457e2c71d0fafdbd5ac8761d",
+  "counts": {
+    "retrieval_annotations": 15,
+    "fact_annotations": 19,
+    "evidence_annotations": 22,
+    "missing_fact_annotations": 0
+  },
+  "metric_policy": "Only label_status=adjudicated is scored; system prelabels never count as gold."
+}

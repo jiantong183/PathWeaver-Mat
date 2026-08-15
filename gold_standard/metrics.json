@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1",
+  "retrieval": {
+    "pool_size": 15,
+    "adjudicated_count": 0,
+    "adjudicated_coverage": 0.0,
+    "uncertain_count": 0,
+    "status": "insufficient_adjudicated_labels",
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "ndcg_at_5": null,
+    "ndcg_at_10": null,
+    "note": "Recall/nDCG are provisional until the complete pooled candidate set is adjudicated."
+  },
+  "facts": {
+    "candidate_count": 19,
+    "adjudicated_candidate_count": 0,
+    "adjudicated_coverage": 0.0,
+    "correct_count": 0,
+    "partial_count": 0,
+    "incorrect_count": 0,
+    "uncertain_count": 0,
+    "candidate_precision_strict": null,
+    "missing_gold_fact_count": 0,
+    "recall": null,
+    "f1": null,
+    "field_accuracy": {
+      "subject_correct": null,
+      "predicate_correct": null,
+      "object_correct": null,
+      "unit_correct_or_na": null,
+      "conditions_correct_or_na": null,
+      "evidence_entails_fact": null
+    },
+    "status": "insufficient_adjudicated_labels",
+    "note": "Recall/F1 remain unavailable until every candidate is adjudicated and missing facts are exhaustively added."
+  },
+  "evidence": {
+    "evidence_count": 22,
+    "adjudicated_count": 0,
+    "adjudicated_coverage": 0.0,
+    "locator_accuracy": null,
+    "excerpt_support_accuracy": null,
+    "pdf_page_accuracy": null,
+    "pdf_adjudicated_count": 0,
+    "status": "insufficient_adjudicated_labels"
+  },
+  "truthfulness_guard": "No metric may be reported as a measured system result unless status=ready and sample counts are shown."
+}

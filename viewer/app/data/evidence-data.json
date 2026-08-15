@@ -1,0 +1,919 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-08-11T09:42:19.336955+00:00",
+  "project": "PathWeaver-Mat",
+  "profileId": "solid_electrolyte_ion_migration",
+  "profileName": "固态电解质离子迁移与模拟方法",
+  "question": "LGPS 类硫化物固态电解质中的协同锂离子迁移路径及其 NEB/MLMD 模拟方法存在哪些证据冲突和研究空白？",
+  "mode": "hybrid",
+  "metrics": {
+    "retrieved": 17,
+    "included": 14,
+    "evidence": 22,
+    "facts": 19,
+    "gaps": 1,
+    "pdfEvidence": 6
+  },
+  "pipeline": [
+    {
+      "label": "问题拆解",
+      "detail": "固态电解质离子迁移与模拟方法",
+      "status": "completed"
+    },
+    {
+      "label": "混合检索",
+      "detail": "17 个候选",
+      "status": "completed"
+    },
+    {
+      "label": "筛选去重",
+      "detail": "14 篇纳入",
+      "status": "completed"
+    },
+    {
+      "label": "PDF 解析",
+      "detail": "2 篇全文缓存",
+      "status": "completed"
+    },
+    {
+      "label": "证据融合",
+      "detail": "22 个证据对象",
+      "status": "completed"
+    },
+    {
+      "label": "Gap 核验",
+      "detail": "1 条候选 Gap",
+      "status": "completed"
+    }
+  ],
+  "papers": [
+    {
+      "docId": "miyagawa-2024",
+      "refNumber": 1,
+      "title": "Accurate description of ion migration in solid-state ion conductors from machine-learning molecular dynamics",
+      "authors": [
+        "Takeru Miyagawa",
+        "Namita Krishnan",
+        "Manuel Grumet",
+        "Christian Reverón Baecker",
+        "Waldemar Kaiser",
+        "David A. Egger"
+      ],
+      "year": 2024,
+      "venue": "Journal of Materials Chemistry A",
+      "doi": "10.1039/D4TA00452C",
+      "sourceUrl": "https://pubs.rsc.org/en/content/articlehtml/2024/ta/d4ta00452c",
+      "sourceKind": "open_primary_page",
+      "score": 0.322581,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=lgps,migration",
+      "evidenceIds": [
+        "ev-miyagawa-1"
+      ],
+      "factIds": [
+        "fact-miyagawa-2024-1",
+        "fact-miyagawa-2024-2"
+      ]
+    },
+    {
+      "docId": "pathflow-2022",
+      "refNumber": 2,
+      "title": "PathFlow: A normalizing flow generator that finds transition paths",
+      "authors": [
+        "Tianyi Liu",
+        "Weihao Gao",
+        "Zhirui Wang",
+        "Chong Wang"
+      ],
+      "year": 2022,
+      "venue": "Proceedings of Machine Learning Research 180",
+      "doi": "",
+      "sourceUrl": "https://proceedings.mlr.press/v180/liu22b.html",
+      "sourceKind": "open_primary_page",
+      "score": 0.254,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=minimum energy path,rare event,transition path",
+      "evidenceIds": [
+        "ev-pathflow-1",
+        "pdf-pathflow-2022-9615ab434f105848",
+        "pdf-pathflow-2022-86e277cb45933458",
+        "pdf-pathflow-2022-ecdd992d7e874d7a"
+      ],
+      "factIds": [
+        "fact-pathflow-2022-1",
+        "fact-pathflow-2022-2"
+      ]
+    },
+    {
+      "docId": "liflow-2025",
+      "refNumber": 3,
+      "title": "Flow matching for accelerated simulation of atomic transport in crystalline materials",
+      "authors": [
+        "Juno Nam",
+        "Sulin Liu",
+        "Gavin Winter",
+        "KyuJung Jun",
+        "Soojung Yang",
+        "Rafael Gómez-Bombarelli"
+      ],
+      "year": 2025,
+      "venue": "Nature Machine Intelligence 7",
+      "doi": "10.1038/s42256-025-01125-4",
+      "sourceUrl": "https://www.nature.com/articles/s42256-025-01125-4",
+      "sourceKind": "primary_abstract_page",
+      "score": 0.236215,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,neb,transport",
+      "evidenceIds": [
+        "ev-liflow-1"
+      ],
+      "factIds": [
+        "fact-liflow-2025-1",
+        "fact-liflow-2025-2"
+      ]
+    },
+    {
+      "docId": "path-entropy-2026",
+      "refNumber": 4,
+      "title": "Path entropy-driven design of solid-state electrolytes",
+      "authors": [
+        "Qiye Guan",
+        "Kaiyang Wang",
+        "Jingjie Yeo",
+        "Yongqing Cai"
+      ],
+      "year": 2026,
+      "venue": "Nature Communications",
+      "doi": "10.1038/s41467-026-71316-z",
+      "sourceUrl": "https://arxiv.org/abs/2412.07115",
+      "sourceKind": "open_preprint",
+      "score": 0.233463,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,migration",
+      "evidenceIds": [
+        "ev-path-entropy-1"
+      ],
+      "factIds": [
+        "fact-path-entropy-2026-1",
+        "fact-path-entropy-2026-2"
+      ]
+    },
+    {
+      "docId": "flowres-2024",
+      "refNumber": 5,
+      "title": "Efficient rare event sampling with unsupervised normalizing flows",
+      "authors": [
+        "Solomon Asghar",
+        "Qing-Xiang Pei",
+        "Giorgio Volpe",
+        "Ran Ni"
+      ],
+      "year": 2024,
+      "venue": "Nature Machine Intelligence 6",
+      "doi": "10.1038/s42256-024-00918-3",
+      "sourceUrl": "https://www.nature.com/articles/s42256-024-00918-3",
+      "sourceKind": "open_primary_page",
+      "score": 0.203653,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=rare event,transition path",
+      "evidenceIds": [
+        "ev-flowres-1"
+      ],
+      "factIds": [
+        "fact-flowres-2024-1",
+        "fact-flowres-2024-2"
+      ]
+    },
+    {
+      "docId": "concerted-ion-2017",
+      "refNumber": 6,
+      "title": "Origin of fast ion diffusion in super-ionic conductors",
+      "authors": [
+        "Xingfeng He",
+        "Yizhou Zhu",
+        "Yifei Mo"
+      ],
+      "year": 2017,
+      "venue": "Nature Communications 8",
+      "doi": "10.1038/ncomms15893",
+      "sourceUrl": "https://www.nature.com/articles/ncomms15893",
+      "sourceKind": "open_primary_page",
+      "score": 0.196748,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,lgps,migration,neb",
+      "evidenceIds": [
+        "ev-concerted-1"
+      ],
+      "factIds": [
+        "fact-concerted-ion-2017-1",
+        "fact-concerted-ion-2017-2"
+      ]
+    },
+    {
+      "docId": "idpp-2014",
+      "refNumber": 7,
+      "title": "Improved initial guess for minimum energy path calculations",
+      "authors": [
+        "Søren Smidstrup",
+        "Andreas Pedersen",
+        "Kurt Stokbro",
+        "Hannes Jónsson"
+      ],
+      "year": 2014,
+      "venue": "The Journal of Chemical Physics 140",
+      "doi": "10.1063/1.4878664",
+      "sourceUrl": "https://arxiv.org/abs/1406.1512",
+      "sourceKind": "open_preprint",
+      "score": 0.176117,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=minimum energy path,neb",
+      "evidenceIds": [
+        "ev-idpp-1",
+        "pdf-idpp-2014-f7239202ff92f2f6",
+        "pdf-idpp-2014-f1edd0a2d5e9d551",
+        "pdf-idpp-2014-bbcb36dc62f1b802"
+      ],
+      "factIds": [
+        "fact-idpp-2014-1",
+        "fact-idpp-2014-2"
+      ]
+    },
+    {
+      "docId": "e5aa2a30b6c6cc9cb4554102d7061c9e19f5b7113ab8f101a1bb0c63d4c71f90",
+      "refNumber": 8,
+      "title": "theoretical design of solid electrolytes with superb ionic conductivity: alloying effect on li+ transportation in cubic li6pa5x chalcogenides",
+      "authors": [
+        "zhuo wang",
+        "min jie xuan",
+        "hong jie xu",
+        "guosheng shao",
+        "zhuo wang, min jie xuan, hong jie xu, and guosheng shao",
+        "haiqing xu"
+      ],
+      "year": 2017,
+      "venue": "arxiv (cornell university)",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.7060621631313788,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,neb,transport",
+      "evidenceIds": [
+        "ev-1bc2e9e832f5606ac1578d7547e81069e17d35495bec67856eb8fe6a5858a769"
+      ],
+      "factIds": [
+        "fact-e5aa2a30b6c6cc9cb4554102d7061c9e19f5b7113ab8f101a1bb0c63d4c71f90-rule-1"
+      ]
+    },
+    {
+      "docId": "97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9",
+      "refNumber": 9,
+      "title": "brief overview of microscopic physical image of ion transport in electrolytes",
+      "authors": [
+        "yuan ren",
+        "zheyi zou",
+        "qian zhao",
+        "da wang",
+        "jia yu",
+        "siqi shi"
+      ],
+      "year": 2020,
+      "venue": "acta phys. sin.",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.6759460157828283,
+      "screeningReason": "unique document; merged 2 search hit(s); score>=threshold; domain terms=lgps,transport",
+      "evidenceIds": [
+        "ev-c287934ff14384fe7f92bc137b123d293e7f259fe8952ba7a43073a2f1d278d9",
+        "ev-37e6e0a66bf3526893c604a3050b6392a99f644e0bb9458f92ef4ca1b4a09df5"
+      ],
+      "factIds": [
+        "fact-97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9-rule-1"
+      ]
+    },
+    {
+      "docId": "76694a4e6c3806ef8dfac7d5aebca6b6735155535939372d399de2364269b124",
+      "refNumber": 10,
+      "title": "固态电解质li_(1+x)al_(x)ti_(2-x)(po_(4))_(3)中li+的迁移特性",
+      "authors": [
+        "李梅[1]",
+        "钟淑英[1]",
+        "胡军平[2]",
+        "孙宝珍[1]",
+        "徐波[1]",
+        "mei li"
+      ],
+      "year": 2024,
+      "venue": "acta physica sinica",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.6407119978852888,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,migration,transport",
+      "evidenceIds": [
+        "ev-d72f71535e1459714cdb75e13503baf0a4b175d61e70dd012f635fea681e80fa"
+      ],
+      "factIds": []
+    },
+    {
+      "docId": "0bec03e388f07fb571888b9166d44b43265878ab92e08c0954582011870bf62e",
+      "refNumber": 11,
+      "title": "ionic correlations and failure of nernst-einstein relation in solid-state electrolytes",
+      "authors": [
+        "aris marcolongo",
+        "nicola marzari",
+        "marcolongo, aris",
+        "marzari, nicola",
+        "n. marzari"
+      ],
+      "year": 2017,
+      "venue": "physical review materials",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.6374370304438697,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=diffusion,lgps,transport",
+      "evidenceIds": [
+        "ev-17478304824fc2d98eae67a76e7200c5cdd77a71325fe54dda355f4d483058cd"
+      ],
+      "factIds": [
+        "fact-0bec03e388f07fb571888b9166d44b43265878ab92e08c0954582011870bf62e-rule-1"
+      ]
+    },
+    {
+      "docId": "9afd559511b3b3d677193f6fa4cdce8053014cd9fd434bce533cc141708f5702",
+      "refNumber": 12,
+      "title": "na^+替位掺杂对li_2mnsio_4的电子结构以及li^+迁移过程的影响",
+      "authors": [
+        "嘉明珍[1,2]|王红艳[1,2]|陈元正[1,2]|马存良[1]"
+      ],
+      "year": 2016,
+      "venue": "acta phys. sin.",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.5643237878311611,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=neb",
+      "evidenceIds": [
+        "ev-1aa288a8382ce9ff5feadfc0bbf03c42b578eff469bb9aabd64039f6d4cabb40"
+      ],
+      "factIds": [
+        "fact-9afd559511b3b3d677193f6fa4cdce8053014cd9fd434bce533cc141708f5702-rule-1"
+      ]
+    },
+    {
+      "docId": "c10af81a1b26fb54f24c2e8673005fe1887b820daefbd473464055aee3a74b9b",
+      "refNumber": 13,
+      "title": "understanding the failure process of sulfide-based all-solid-state lithium batteries via operando nuclear magnetic resonance spectroscopy",
+      "authors": [
+        "liang, ziteng",
+        "xiang, yuxuan",
+        "wang, kangjun",
+        "zhu, jianping",
+        "jin, yanting",
+        "wang, hongchun"
+      ],
+      "year": 2023,
+      "venue": "nat commun",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.5170021760857975,
+      "screeningReason": "unique document; merged 1 search hit(s); score>=threshold; domain terms=lgps",
+      "evidenceIds": [
+        "ev-0dbe33448e4ba0b78124d42f9f1685a36f5c1750cf758fb022718513a13be567"
+      ],
+      "factIds": []
+    },
+    {
+      "docId": "e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428",
+      "refNumber": 14,
+      "title": "application of in-situ characterization techniques  in all-solid-state lithium batteries",
+      "authors": [
+        "de-ping li",
+        "cheng-zhi ke",
+        "li-jie ci",
+        "li zhang",
+        "jing-yu lu",
+        "qiao-bao zhang"
+      ],
+      "year": 2021,
+      "venue": "acta phys. sin.",
+      "doi": "",
+      "sourceUrl": "",
+      "sourceKind": "sciverse_api",
+      "score": 0.5052819372741159,
+      "screeningReason": "unique document; merged 2 search hit(s); score>=threshold; domain terms=lgps",
+      "evidenceIds": [
+        "ev-0fd940f730a71beea588802a286a20b2670f6d2421db5e6a0a1f27d8739af6cc",
+        "ev-6bb811cd5b21dd0f70da167994975a48627f8d51b5a0edf7108b288350d588ce"
+      ],
+      "factIds": [
+        "fact-e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428-rule-1"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "ev-miyagawa-1",
+      "docId": "miyagawa-2024",
+      "title": "Accurate description of ion migration in solid-state ion conductors from machine-learning molecular dynamics",
+      "sourceUrl": "https://pubs.rsc.org/en/content/articlehtml/2024/ta/d4ta00452c",
+      "locator": "Abstract",
+      "text": "Li10GeP2S12, which features concerted Li+ migration",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "16665294b9935e3e01f49d49813dd0e7f74be1c381922aaaa8f3f69c22f89fb5"
+    },
+    {
+      "evidenceId": "ev-pathflow-1",
+      "docId": "pathflow-2022",
+      "title": "PathFlow: A normalizing flow generator that finds transition paths",
+      "sourceUrl": "https://proceedings.mlr.press/v180/liu22b.html",
+      "locator": "Abstract",
+      "text": "PathFlow can function as a one-shot generator as well as a transition pathfinder.",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "6748e039d392596e42c7733acfcbf900cfe6110ea673742a127402b8f00c8b1c"
+    },
+    {
+      "evidenceId": "pdf-pathflow-2022-9615ab434f105848",
+      "docId": "pathflow-2022",
+      "title": "PathFlow: A normalizing flow generator that finds transition paths",
+      "sourceUrl": "https://proceedings.mlr.press/v180/liu22b.html",
+      "locator": "PDF p.8; section=4.1 ESTIMATION ERROR; chunk_id=9615ab434f105848614ab5ce896575967ba808caf0247b56cd8d60e5adb996de",
+      "text": "…estimation of the Boltzmann Distribution generated by Meta Dynamics. Transition pathways found by PathFlow, string method and NEB overlap in most regions.",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "297b3e992273cab81e0e064590e867d45d1ec71ad09cfcfc5af532b15f30af8d"
+    },
+    {
+      "evidenceId": "pdf-pathflow-2022-86e277cb45933458",
+      "docId": "pathflow-2022",
+      "title": "PathFlow: A normalizing flow generator that finds transition paths",
+      "sourceUrl": "https://proceedings.mlr.press/v180/liu22b.html",
+      "locator": "PDF p.9; section=7 CONCLUSION AND PERSPECTIVE; chunk_id=86e277cb45933458473656f6c5326fe3de023573a11cf9ed435eef130c40f54d",
+      "text": "…leads to a faster path finding speed and fewer simulation trials. In addition, PathFlow can be viewed as one successful application of multitask learning to physics.",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "ca01421bb5c2f14692843408c9bb008f1958041f3ff5d0780d90ea0e7f629f1b"
+    },
+    {
+      "evidenceId": "pdf-pathflow-2022-ecdd992d7e874d7a",
+      "docId": "pathflow-2022",
+      "title": "PathFlow: A normalizing flow generator that finds transition paths",
+      "sourceUrl": "https://proceedings.mlr.press/v180/liu22b.html",
+      "locator": "PDF p.1; section=Abstract; chunk_id=ecdd992d7e874d7a1a252c5c424253a2eb5e5d8994d7df10bc609b5203699941",
+      "text": "Though a Boltzmann generator can directly generate independent metastable states, it lacks the ability to find transition pathways and describe the whole transition process. In this paper, we propose PathFlow…",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "6b5413c33c962722e9c4798d21fd9625c66482c2146a9b54e5733bb2f19a4c56"
+    },
+    {
+      "evidenceId": "ev-liflow-1",
+      "docId": "liflow-2025",
+      "title": "Flow matching for accelerated simulation of atomic transport in crystalline materials",
+      "sourceUrl": "https://www.nature.com/articles/s42256-025-01125-4",
+      "locator": "Abstract",
+      "text": "formulates the task as the conditional generation of atomic displacements",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "df56716d6a615b1131cb638659c1d18270f8931d87d98d43f62aee7314e64186"
+    },
+    {
+      "evidenceId": "ev-path-entropy-1",
+      "docId": "path-entropy-2026",
+      "title": "Path entropy-driven design of solid-state electrolytes",
+      "sourceUrl": "https://arxiv.org/abs/2412.07115",
+      "locator": "Abstract",
+      "text": "path entropy governs kinetic process in dense and mobile ionic systems",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "5c4cfbc04e2a06b421e3323322ce94631cf0a2ec43fd3d5fe4651491981fa1ed"
+    },
+    {
+      "evidenceId": "ev-flowres-1",
+      "docId": "flowres-2024",
+      "title": "Efficient rare event sampling with unsupervised normalizing flows",
+      "sourceUrl": "https://www.nature.com/articles/s42256-024-00918-3",
+      "locator": "Abstract",
+      "text": "generating high-quality non-local Monte Carlo proposals",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "3d7302c7ed2c83a7db405f337a86f19e2867b0308069653f7b4e08453076fbfd"
+    },
+    {
+      "evidenceId": "ev-concerted-1",
+      "docId": "concerted-ion-2017",
+      "title": "Origin of fast ion diffusion in super-ionic conductors",
+      "sourceUrl": "https://www.nature.com/articles/ncomms15893",
+      "locator": "Results, Concerted ion migration in super-ionic conductors",
+      "text": "multiple ions hop simultaneously into their nearest sites within a few picoseconds",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "ad93170e8b52853e653e31ef28b41dbd8b98385ec1a12a2e5cc3c3388a233279"
+    },
+    {
+      "evidenceId": "ev-idpp-1",
+      "docId": "idpp-2014",
+      "title": "Improved initial guess for minimum energy path calculations",
+      "sourceUrl": "https://arxiv.org/abs/1406.1512",
+      "locator": "Abstract",
+      "text": "A method is presented for generating a good initial guess of a transition path",
+      "kind": "curated_primary_excerpt",
+      "contentHash": "bad5c04a895d86fc0e0853648773b982484aecc1abe6b96223ed06876c3a90ca"
+    },
+    {
+      "evidenceId": "pdf-idpp-2014-f7239202ff92f2f6",
+      "docId": "idpp-2014",
+      "title": "Improved initial guess for minimum energy path calculations",
+      "sourceUrl": "https://arxiv.org/abs/1406.1512",
+      "locator": "PDF p.11; section=IV. CONCLUSIONS; chunk_id=f7239202ff92f2f6ea8650d190124d09df659001e29c57241c00cf524c6bf1db",
+      "text": "CONCLUSIONS The IDPP method presented here is a robust and simple method for generating the input for NEB calculations of minimum energy paths. It can save considerable amount of computer…",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "a8ca9eaacfd71785bcf287fcf853d86e2e3a11d13315ffaec6a8147cc6abb67b"
+    },
+    {
+      "evidenceId": "pdf-idpp-2014-f1edd0a2d5e9d551",
+      "docId": "idpp-2014",
+      "title": "Improved initial guess for minimum energy path calculations",
+      "sourceUrl": "https://arxiv.org/abs/1406.1512",
+      "locator": "PDF p.10; section=C. Exchange of Si-atoms in amorphous silicon; chunk_id=f1edd0a2d5e9d551f9bdf3bd9de9251042036c229b86c3388174af89afe9ff96",
+      "text": "…any of the three paths shown in (a-c) using atomic forces obtained from DFT.10",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "ebf39512a92a0dea718dd19556f508dbb6531ef0c9006b26cd369f2ef1f74468"
+    },
+    {
+      "evidenceId": "pdf-idpp-2014-bbcb36dc62f1b802",
+      "docId": "idpp-2014",
+      "title": "Improved initial guess for minimum energy path calculations",
+      "sourceUrl": "https://arxiv.org/abs/1406.1512",
+      "locator": "PDF p.1; section=front matter; chunk_id=bbcb36dc62f1b8029c15cacf00e28fde9fc41d870d0b92ca997710af7be6fe88",
+      "text": "…FI-00076, Finland A method is presented for generating a good initial guess of a transition path between given initial and final states of a system without evaluation of the energy.…",
+      "kind": "pdf_fulltext_span",
+      "contentHash": "863abaa04cd45ea00219d99155a20a43f5053a2423c437a4035e3901fe9c6808"
+    },
+    {
+      "evidenceId": "ev-1bc2e9e832f5606ac1578d7547e81069e17d35495bec67856eb8fe6a5858a769",
+      "docId": "e5aa2a30b6c6cc9cb4554102d7061c9e19f5b7113ab8f101a1bb0c63d4c71f90",
+      "title": "theoretical design of solid electrolytes with superb ionic conductivity: alloying effect on li+ transportation in cubic li6pa5x chalcogenides",
+      "sourceUrl": "",
+      "locator": "page=12; offset=35336; chunk_id=1bc2e9e832f5606ac1578d7547e81069e17d35495bec67856eb8fe6a5858a769",
+      "text": "The transport data for $\\mathrm{Li^{+}}$ are summarized in Table 3 to compare with CI-NEB data and data from literature.",
+      "kind": "sciverse_span",
+      "contentHash": "7b64755da517e302c326a7f926735d911083659560023df9b725b913e42e5b36"
+    },
+    {
+      "evidenceId": "ev-c287934ff14384fe7f92bc137b123d293e7f259fe8952ba7a43073a2f1d278d9",
+      "docId": "97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9",
+      "title": "brief overview of microscopic physical image of ion transport in electrolytes",
+      "sourceUrl": "",
+      "locator": "page=10; offset=24205; chunk_id=c287934ff14384fe7f92bc137b123d293e7f259fe8952ba7a43073a2f1d278d9",
+      "text": "# 3.3.2 硫化物型固态电解质 硫化物固体电解质 $\\mathrm{Li}_{10}\\mathrm{GeP}_2\\mathrm{S}_{12}(\\mathrm{LGPS})$ 的离子电导率接近甚至高于液态电解质的离子电导率, 其中文献报道的 LGPS 离子电导率可达 $2.2\\mathrm{mS}\\cdot \\mathrm{cm}^{-1}$ [102] 和 $12.0\\mathrm{mS}\\cdot \\mathrm{cm}^{-1}$ [103], LiSiPSCl 的离子电导率甚至可达到 $25.0\\mathrm{mS}\\cdot \\mathrm{cm}^{-1}$ [104].",
+      "kind": "sciverse_span",
+      "contentHash": "3fb540aecd7b506d05cd0ed5646ba5edbff97cbc2663f4aaaf1a607529f58dea"
+    },
+    {
+      "evidenceId": "ev-37e6e0a66bf3526893c604a3050b6392a99f644e0bb9458f92ef4ca1b4a09df5",
+      "docId": "97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9",
+      "title": "brief overview of microscopic physical image of ion transport in electrolytes",
+      "sourceUrl": "",
+      "locator": "page=10; offset=25232; chunk_id=37e6e0a66bf3526893c604a3050b6392a99f644e0bb9458f92ef4ca1b4a09df5",
+      "text": "物理学报 Acta Phys.",
+      "kind": "sciverse_span",
+      "contentHash": "850493b04ad06e6f1332c4c202cc135abdccf1feb2842751cd8c2656decc0874"
+    },
+    {
+      "evidenceId": "ev-d72f71535e1459714cdb75e13503baf0a4b175d61e70dd012f635fea681e80fa",
+      "docId": "76694a4e6c3806ef8dfac7d5aebca6b6735155535939372d399de2364269b124",
+      "title": "固态电解质li_(1+x)al_(x)ti_(2-x)(po_(4))_(3)中li+的迁移特性",
+      "sourceUrl": "",
+      "locator": "page=7; offset=20451; chunk_id=d72f71535e1459714cdb75e13503baf0a4b175d61e70dd012f635fea681e80fa",
+      "text": "Case等[62]根据MD方法证实了 $\\mathrm{Li^{+}}$ 的迁移路径只发生在 $\\mathrm{Li}_{6\\mathrm{b}}$ 和 $\\mathrm{Li}_{18\\mathrm{e}}$ 位点之间，在Redhammer等[48]的研究中， $\\mathrm{Li^{+}}$ 实际上是以协同迁移的方式在LATP晶体内部进行扩散的.因而有必要研究3种Al掺杂浓度对 $\\mathrm{Li^{+}}$ 协同迁移方式的迁移特性的影响，具体的迁移路径以及计算所得的LTP和不同Al掺杂浓度下的LATP在同一路径下的迁移势垒如图8所示.",
+      "kind": "sciverse_span",
+      "contentHash": "6c1ea9a5089cd2ffebdfe69e6e781dc0a84111b62c23e1e393173f96b5e78dcf"
+    },
+    {
+      "evidenceId": "ev-17478304824fc2d98eae67a76e7200c5cdd77a71325fe54dda355f4d483058cd",
+      "docId": "0bec03e388f07fb571888b9166d44b43265878ab92e08c0954582011870bf62e",
+      "title": "ionic correlations and failure of nernst-einstein relation in solid-state electrolytes",
+      "sourceUrl": "",
+      "locator": "page=0; offset=3146; chunk_id=17478304824fc2d98eae67a76e7200c5cdd77a71325fe54dda355f4d483058cd",
+      "text": "LGPS, first synthesized in 2011 [5], has immediately attracted the interest of the computational physics community [4,6].",
+      "kind": "sciverse_span",
+      "contentHash": "45eb7ae929e772eae2ce657e6945848ed1405af48aa7ec411788de657ee20acb"
+    },
+    {
+      "evidenceId": "ev-1aa288a8382ce9ff5feadfc0bbf03c42b578eff469bb9aabd64039f6d4cabb40",
+      "docId": "9afd559511b3b3d677193f6fa4cdce8053014cd9fd434bce533cc141708f5702",
+      "title": "na^+替位掺杂对li_2mnsio_4的电子结构以及li^+迁移过程的影响",
+      "sourceUrl": "",
+      "locator": "page=3; offset=9347; chunk_id=1aa288a8382ce9ff5feadfc0bbf03c42b578eff469bb9aabd64039f6d4cabb40",
+      "text": "选取单个锂空位和CI-NEB方法模拟锂离子迁移过程，对于未掺杂的 $\\mathrm{Li_{2}M n S i O_{4}}$ 结构，每个晶胞包括31个 ${\\mathrm{Li^{+}}}$ 离子和1个 $\\operatorname{Li}^{+}$ 空位，选取图1(a)中Pathway A,Pathway B,Pathway C 三条迁移路径.图3给出了三种不同的路径上 ${\\mathrm{Li^{+}}}$ 离子的迁移过程以及跃迁势垒图，为了计算结果的准确性， $\\mathrm{Li_{2}M n S i O_{4}}$ 晶体中 ${\\mathrm{Li^{+}}}$…",
+      "kind": "sciverse_span",
+      "contentHash": "f98023babe0750242d378da803eb40ac6b975c599ae9796c75720592e73f6872"
+    },
+    {
+      "evidenceId": "ev-0dbe33448e4ba0b78124d42f9f1685a36f5c1750cf758fb022718513a13be567",
+      "docId": "c10af81a1b26fb54f24c2e8673005fe1887b820daefbd473464055aee3a74b9b",
+      "title": "understanding the failure process of sulfide-based all-solid-state lithium batteries via operando nuclear magnetic resonance spectroscopy",
+      "sourceUrl": "",
+      "locator": "page=9; offset=45476; chunk_id=0dbe33448e4ba0b78124d42f9f1685a36f5c1750cf758fb022718513a13be567",
+      "text": "The NMR results in this work complementarily provide quantitative insight into a non-destructive analysis way, and illustrate the adverse effects of using excess lithium…",
+      "kind": "sciverse_span",
+      "contentHash": "1bcbe659da0eedc8e4784869aa99c00b2a9a9d9efa72d8d86e9591347d252859"
+    },
+    {
+      "evidenceId": "ev-0fd940f730a71beea588802a286a20b2670f6d2421db5e6a0a1f27d8739af6cc",
+      "docId": "e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428",
+      "title": "application of in-situ characterization techniques  in all-solid-state lithium batteries",
+      "sourceUrl": "",
+      "locator": "page=11; offset=22802; chunk_id=0fd940f730a71beea588802a286a20b2670f6d2421db5e6a0a1f27d8739af6cc",
+      "text": "![](dt=2026-06-05/ht=13/738447cec30bb2298ba93d8633e5d3ea4da281e58db32e2cc445ce41d9f76db0.jpg) ![](dt=2026-06-05/ht=13/6686af76dcec46525467a818eb73306ed17dab98947faa2cdf5e73b89668137d.jpg) 对锂金属在典型硫化物固体电解质 $\\mathrm{Li}_{10}\\mathrm{GeP}_2\\mathrm{S}_{12}$ (LGPS) 表面的电化学沉积过程进行原位表征, 以研究 LGPS 与锂金属的界面稳定性.",
+      "kind": "sciverse_span",
+      "contentHash": "515d850cc0ca51381da9eb2ccfc3c6a58f685af63b7b8f8be9b87a665eb54a80"
+    },
+    {
+      "evidenceId": "ev-6bb811cd5b21dd0f70da167994975a48627f8d51b5a0edf7108b288350d588ce",
+      "docId": "e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428",
+      "title": "application of in-situ characterization techniques  in all-solid-state lithium batteries",
+      "sourceUrl": "",
+      "locator": "page=15; offset=32092; chunk_id=6bb811cd5b21dd0f70da167994975a48627f8d51b5a0edf7108b288350d588ce",
+      "text": "http://www.cnki.net 要基于硫化物固体电解质，包括 $\\mathrm{Li}_2\\mathrm{S - P}_2\\mathrm{S}_5$ (LPS), $\\mathrm{Li}_{10}\\mathrm{GeP}_2\\mathrm{S}_{12}$ (LGPS)，与 $\\mathrm{Li}_{10}\\mathrm{SnP}_2\\mathrm{S}_{12}$ (LSPS)等.",
+      "kind": "sciverse_span",
+      "contentHash": "8cde9ef92be84ab937f053cd1aa6f2d786b15040ec5cca71ced84fe9231e7716"
+    }
+  ],
+  "facts": [
+    {
+      "factId": "fact-miyagawa-2024-1",
+      "docId": "miyagawa-2024",
+      "category": "mechanism",
+      "subject": "LGPS",
+      "predicate": "ion_migration_mode",
+      "object": "concerted lithium-ion migration",
+      "unit": null,
+      "evidenceId": "ev-miyagawa-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-miyagawa-2024-2",
+      "docId": "miyagawa-2024",
+      "category": "method",
+      "subject": "machine-learning molecular dynamics",
+      "predicate": "reduces_cost_relative_to",
+      "object": "ab initio molecular dynamics",
+      "unit": null,
+      "evidenceId": "ev-miyagawa-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-pathflow-2022-1",
+      "docId": "pathflow-2022",
+      "category": "method",
+      "subject": "PathFlow",
+      "predicate": "generates",
+      "object": "transition paths",
+      "unit": null,
+      "evidenceId": "ev-pathflow-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-pathflow-2022-2",
+      "docId": "pathflow-2022",
+      "category": "scope",
+      "subject": "PathFlow",
+      "predicate": "validation_scope",
+      "object": "model potential and alanine dipeptide",
+      "unit": null,
+      "evidenceId": "ev-pathflow-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-liflow-2025-1",
+      "docId": "liflow-2025",
+      "category": "method",
+      "subject": "LiFlow",
+      "predicate": "generates",
+      "object": "conditional atomic displacements",
+      "unit": null,
+      "evidenceId": "ev-liflow-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-liflow-2025-2",
+      "docId": "liflow-2025",
+      "category": "scope",
+      "subject": "LiFlow",
+      "predicate": "target_output",
+      "object": "atomic transport trajectories and diffusion statistics",
+      "unit": null,
+      "evidenceId": "ev-liflow-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-path-entropy-2026-1",
+      "docId": "path-entropy-2026",
+      "category": "mechanism",
+      "subject": "solid-state electrolytes",
+      "predicate": "kinetic_descriptor",
+      "object": "path entropy",
+      "unit": null,
+      "evidenceId": "ev-path-entropy-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-path-entropy-2026-2",
+      "docId": "path-entropy-2026",
+      "category": "gap_signal",
+      "subject": "single static barrier",
+      "predicate": "may_underrepresent",
+      "object": "pathway multiplicity and collective kinetics",
+      "unit": null,
+      "evidenceId": "ev-path-entropy-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-flowres-2024-1",
+      "docId": "flowres-2024",
+      "category": "method",
+      "subject": "FlowRES",
+      "predicate": "enhances",
+      "object": "rare-event Monte Carlo sampling",
+      "unit": null,
+      "evidenceId": "ev-flowres-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-flowres-2024-2",
+      "docId": "flowres-2024",
+      "category": "scope",
+      "subject": "FlowRES",
+      "predicate": "validation_scope",
+      "object": "Brownian-particle equilibrium and non-equilibrium systems",
+      "unit": null,
+      "evidenceId": "ev-flowres-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-concerted-ion-2017-1",
+      "docId": "concerted-ion-2017",
+      "category": "mechanism",
+      "subject": "LGPS",
+      "predicate": "ion_migration_mode",
+      "object": "multi-ion concerted hopping",
+      "unit": null,
+      "evidenceId": "ev-concerted-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-concerted-ion-2017-2",
+      "docId": "concerted-ion-2017",
+      "category": "numerical_result",
+      "subject": "LGPS concerted migration",
+      "predicate": "migration_barrier",
+      "object": 0.2,
+      "unit": "eV",
+      "evidenceId": "ev-concerted-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-idpp-2014-1",
+      "docId": "idpp-2014",
+      "category": "baseline",
+      "subject": "IDPP",
+      "predicate": "improves",
+      "object": "initial transition path",
+      "unit": null,
+      "evidenceId": "ev-idpp-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-idpp-2014-2",
+      "docId": "idpp-2014",
+      "category": "baseline",
+      "subject": "linear interpolation",
+      "predicate": "baseline_for",
+      "object": "minimum-energy-path initialization",
+      "unit": null,
+      "evidenceId": "ev-idpp-1",
+      "reviewPending": false
+    },
+    {
+      "factId": "fact-e5aa2a30b6c6cc9cb4554102d7061c9e19f5b7113ab8f101a1bb0c63d4c71f90-rule-1",
+      "docId": "e5aa2a30b6c6cc9cb4554102d7061c9e19f5b7113ab8f101a1bb0c63d4c71f90",
+      "category": "method_mention",
+      "subject": "材料体系【待人工规范化】",
+      "predicate": "文献片段明确提及模拟方法",
+      "object": "CI-NEB",
+      "unit": null,
+      "evidenceId": "ev-1bc2e9e832f5606ac1578d7547e81069e17d35495bec67856eb8fe6a5858a769",
+      "reviewPending": true
+    },
+    {
+      "factId": "fact-97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9-rule-1",
+      "docId": "97b84215f5d293dda8764edf8c07dc36b52ffb60615eec06c5429f20b07c28c9",
+      "category": "material_mention",
+      "subject": "LGPS",
+      "predicate": "文献片段明确提及",
+      "object": "LGPS",
+      "unit": null,
+      "evidenceId": "ev-c287934ff14384fe7f92bc137b123d293e7f259fe8952ba7a43073a2f1d278d9",
+      "reviewPending": true
+    },
+    {
+      "factId": "fact-0bec03e388f07fb571888b9166d44b43265878ab92e08c0954582011870bf62e-rule-1",
+      "docId": "0bec03e388f07fb571888b9166d44b43265878ab92e08c0954582011870bf62e",
+      "category": "material_mention",
+      "subject": "LGPS",
+      "predicate": "文献片段明确提及",
+      "object": "LGPS",
+      "unit": null,
+      "evidenceId": "ev-17478304824fc2d98eae67a76e7200c5cdd77a71325fe54dda355f4d483058cd",
+      "reviewPending": true
+    },
+    {
+      "factId": "fact-9afd559511b3b3d677193f6fa4cdce8053014cd9fd434bce533cc141708f5702-rule-1",
+      "docId": "9afd559511b3b3d677193f6fa4cdce8053014cd9fd434bce533cc141708f5702",
+      "category": "method_mention",
+      "subject": "材料体系【待人工规范化】",
+      "predicate": "文献片段明确提及模拟方法",
+      "object": "CI-NEB",
+      "unit": null,
+      "evidenceId": "ev-1aa288a8382ce9ff5feadfc0bbf03c42b578eff469bb9aabd64039f6d4cabb40",
+      "reviewPending": true
+    },
+    {
+      "factId": "fact-e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428-rule-1",
+      "docId": "e4f2d4d0cdb200a5c7c4d34cca2266c6a10d5fc510be2a7e4f3b642073a42428",
+      "category": "material_mention",
+      "subject": "LGPS",
+      "predicate": "文献片段明确提及",
+      "object": "LGPS",
+      "unit": null,
+      "evidenceId": "ev-0fd940f730a71beea588802a286a20b2670f6d2421db5e6a0a1f27d8739af6cc",
+      "reviewPending": true
+    }
+  ],
+  "gaps": [
+    {
+      "gapId": "gap-endpoint-conditioned-multipath-001",
+      "status": "candidate_supported_in_seed_corpus",
+      "problem": "当前种子证据分别支持生成式转移路径、晶体原子输运生成、LGPS 协同迁移和 IDPP/NEB 初路径，但尚未形成针对周期性固态电解质的端点条件多路径生成、独立路径去重及 ML势—DFT 分级核验的统一证据链。",
+      "supportingEvidenceIds": [
+        "ev-concerted-1",
+        "pdf-idpp-2014-bbcb36dc62f1b802",
+        "ev-liflow-1",
+        "ev-miyagawa-1",
+        "pdf-pathflow-2022-ecdd992d7e874d7a"
+      ],
+      "missingOrConflictingEvidence": "缺少在同一公开基准上对线性插值、IDPP 与生成式多路径初猜进行等预算比较的证据；也缺少对协同路径覆盖率、NEB 收敛率和 DFT 能垒排序一致性的联合报告。",
+      "noveltyBasis": "这是当前小规模种子语料内的候选缺失连接，不是领域级查新结论；必须通过 Sciverse 扩展检索和引文追溯复核。",
+      "operability": "可在 LGPS 小体系上先生成多路径，并使用几何规则、公开机器学习势、ML-NEB 和少量 DFT-NEB 分级验证。",
+      "falsifiableHypothesis": "相同 DFT-NEB 预算下，端点条件生成模型能够获得不少于 IDPP 的低能路径覆盖，并提高独立可收敛路径数量。",
+      "suggestedValidation": "冻结端点、超胞、图像数和 DFT 预算；比较线性插值、IDPP 与条件生成模型的有效率、独立路径数、NEB 收敛率、最低能垒覆盖、DFT 调用次数和墙钟时间。",
+      "evidenceCompleteness": 1.0,
+      "score": null
+    }
+  ],
+  "parserDocuments": [
+    {
+      "docId": "idpp-2014",
+      "backend": "mineru",
+      "requestedBackend": "mineru",
+      "fallbackReason": "",
+      "pageCount": 14,
+      "nonemptyPageCount": 14,
+      "characterCount": 26778,
+      "chunkCount": 35,
+      "pdfSha256": "aa53a833f537d0e4c11e01d7db684e1331f64ee28fddd9cbb26e2ca2e113732d",
+      "contentTypes": {
+        "text": 52,
+        "aside_text": 1,
+        "page_number": 13,
+        "equation": 5,
+        "image": 4,
+        "table": 1,
+        "chart": 2,
+        "list": 1
+      }
+    },
+    {
+      "docId": "pathflow-2022",
+      "backend": "mineru",
+      "requestedBackend": "mineru",
+      "fallbackReason": "",
+      "pageCount": 11,
+      "nonemptyPageCount": 11,
+      "characterCount": 56190,
+      "chunkCount": 85,
+      "pdfSha256": "043b15b7c73c3419e81c4ad67267999575aedeba74a03c7453a94793615e73d0",
+      "contentTypes": {
+        "text": 114,
+        "equation": 47,
+        "footer": 1,
+        "image": 1,
+        "page_number": 10,
+        "chart": 3,
+        "table": 1,
+        "list": 3
+      }
+    }
+  ],
+  "limitations": [
+    "Offline seed corpus is curated and small; Sciverse retrieval is budget-limited; neither is a systematic review.",
+    "Sciverse rule-extracted facts require manual review before use as scientific claims.",
+    "No LLM inference, NEB, ML-potential, or DFT result is claimed in the current Demo.",
+    "PDF caches record the actual parser backend; pypdf fallback output must not be described as MinerU output."
+  ],
+  "audit": {
+    "factEvidenceLinksComplete": true,
+    "gapEvidenceLinksComplete": true,
+    "referencesSequential": true,
+    "sensitiveFieldsExcluded": true
+  }
+}

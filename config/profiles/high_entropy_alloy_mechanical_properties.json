@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "high_entropy_alloy_mechanical_properties",
+  "display_name": "高熵合金成分—加工—组织—强塑性",
+  "report_title": "PathWeaver-Mat 高熵合金文献调研迁移性验证报告",
+  "default_question": "高熵合金的成分、加工过程、相结构和晶粒尺度如何共同影响强度与延性，当前小规模证据中存在哪些不可直接比较的条件和缺失连接？",
+  "offline_corpus": "data/hea_seed_corpus.jsonl",
+  "screening_terms": [
+    "high-entropy alloy",
+    "high entropy alloy",
+    "multicomponent alloy",
+    "multi-principal element",
+    "cocrfemnni",
+    "cantor alloy",
+    "fcc",
+    "bcc",
+    "microstructure",
+    "strength",
+    "ductility",
+    "tensile"
+  ],
+  "query_expansion": {
+    "高熵合金": ["high-entropy alloy", "multi-principal element alloy", "complex concentrated alloy"],
+    "成分": ["composition", "equiatomic", "non-equiatomic", "alloy design"],
+    "加工": ["processing", "casting", "cold rolling", "recrystallization", "additive manufacturing"],
+    "组织": ["microstructure", "phase fraction", "grain size", "FCC", "BCC", "HCP"],
+    "强度": ["yield strength", "tensile strength", "strain hardening"],
+    "延性": ["ductility", "elongation", "strength-ductility trade-off"]
+  },
+  "evidence_terms": [
+    "high-entropy alloy",
+    "high entropy alloy",
+    "cocrfemnni",
+    "cantor alloy",
+    "fcc",
+    "bcc",
+    "hcp",
+    "dual-phase",
+    "grain size",
+    "yield strength",
+    "tensile strength",
+    "ductility",
+    "elongation",
+    "recrystallized",
+    "cold rolled",
+    "martensitic transformation"
+  ],
+  "comparison_terms": [
+    "strength-ductility",
+    "increased with decreasing temperature",
+    "grain size",
+    "single fcc",
+    "dual-phase",
+    "phase boundary",
+    "transformation-induced",
+    "strain hardening"
+  ],
+  "material_aliases": {
+    "fe20cr20mn20ni20co20": "CoCrFeMnNi (Cantor alloy)",
+    "cocrfemnni": "CoCrFeMnNi (Cantor alloy)",
+    "crmnfeconi": "CoCrFeMnNi (Cantor alloy)",
+    "alcocrfeni": "AlCoCrFeNi"
+  },
+  "subject_rules": [
+    {
+      "label": "CoCrFeMnNi (Cantor alloy)",
+      "patterns": ["cocrfemnni", "fe20cr20mn20ni20co20", "cantor alloy"]
+    },
+    {
+      "label": "AlCoCrFeNi",
+      "patterns": ["alcocrfeni"]
+    },
+    {
+      "label": "高熵合金【成分待人工规范化】",
+      "patterns": ["high-entropy alloy", "high entropy alloy"]
+    }
+  ],
+  "unit_aliases": {
+    "gpa": "GPa",
+    "mpa": "MPa",
+    "k": "K",
+    "°c": "°C",
+    "%": "%",
+    "μm": "μm",
+    "um": "μm",
+    "s-1": "s⁻¹"
+  },
+  "fact_rules": [
+    {
+      "category": "structure_mention",
+      "predicate": "文献片段明确提及相结构",
+      "object": "FCC",
+      "patterns": ["fcc", "face-centered cubic", "face-centred cubic"]
+    },
+    {
+      "category": "structure_mention",
+      "predicate": "文献片段明确提及相结构",
+      "object": "BCC",
+      "patterns": ["bcc", "body-centered cubic", "body-centred cubic"]
+    },
+    {
+      "category": "mechanism_mention",
+      "predicate": "文献片段明确提及变形机制",
+      "object": "martensitic transformation",
+      "patterns": ["martensitic transformation", "transformation-induced"]
+    },
+    {
+      "category": "processing_mention",
+      "predicate": "文献片段明确提及加工过程",
+      "object": "cold rolling",
+      "patterns": ["cold rolled", "cold rolling"]
+    },
+    {
+      "category": "property_mention",
+      "predicate": "文献片段明确提及力学性能",
+      "object": "strength and ductility",
+      "patterns": ["strength", "ductility"]
+    }
+  ],
+  "gap": {
+    "gap_id": "gap-hea-cross-condition-comparability-smoke-001",
+    "required_doc_ids": ["cantor-2004", "otto-2013", "gludovatz-2014", "li-trip-2016"],
+    "status_when_passed": "smoke_test_supported_missing_connection",
+    "problem": "当前小规模证据分别覆盖等原子多组元合金的相形成、CoCrFeMnNi 的温度/晶粒尺度效应、低温损伤容限以及亚稳双相合金的相变强化，但不同论文的成分、加工态、晶粒尺度、测试温度和性能指标尚未形成可直接比较的统一结构化矩阵。",
+    "missing_or_conflicting_evidence": "缺少在一致成分定义、热机械历史、晶粒尺度和测试协议下同时报告相分数、屈服强度、均匀延伸率与断裂韧性的证据；跨文献数值不能在未校正条件差异时直接排序。",
+    "novelty_basis": "这只是用于验证领域迁移能力的小语料缺失连接，不是高熵合金领域 Research Gap 或查新结论；需要扩展检索、原文核对和专家评审。",
+    "operability": "可先建立成分—加工—相结构—晶粒尺度—测试温度—强度/延性条件矩阵，对缺失字段进行定向检索和人工补标。",
+    "falsifiable_hypothesis": "在控制成分、晶粒尺度和测试温度后，双相或亚稳相机制是否仍能相对单相 FCC 基线同时提高强度与延性，可通过同协议实验数据或可追溯文献子集检验。",
+    "suggested_validation": "构建统一字段与单位的人工金标准；按成分和测试温度分层，比较单相 FCC、双相及 TRIP/TWIP 机制下的屈服强度、均匀延伸率和断裂指标，并记录加工历史。"
+  },
+  "limitations": [
+    "The HEA profile is a transfer smoke test based on a four-paper curated corpus, not a systematic review or domain-level gap claim."
+  ]
+}

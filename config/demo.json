@@ -1,0 +1,11 @@
+{
+  "project": "PathWeaver-Mat",
+  "default_profile": "config/profiles/solid_electrolyte_ion_migration.json",
+  "random_seed": 20260811,
+  "top_k": 20,
+  "sciverse_top_k": 10,
+  "sciverse_timeout_seconds": 30,
+  "screening_threshold": 0.01,
+  "evidence_gate": 0.75,
+  "pdf_max_chunks_per_paper": 3
+}

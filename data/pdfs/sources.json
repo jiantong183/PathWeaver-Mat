@@ -1,0 +1,16 @@
+[
+  {
+    "doc_id": "pathflow-2022",
+    "title": "PathFlow: A Normalizing Flow Generator that Finds Transition Paths",
+    "source_url": "https://proceedings.mlr.press/v180/liu22b.html",
+    "pdf_url": "https://proceedings.mlr.press/v180/liu22b/liu22b.pdf",
+    "license_note": "Openly accessible from the PMLR publisher page; this Demo does not assert broader redistribution rights beyond the source terms."
+  },
+  {
+    "doc_id": "idpp-2014",
+    "title": "Improved initial guess for minimum energy path calculations",
+    "source_url": "https://arxiv.org/abs/1406.1512",
+    "pdf_url": "https://arxiv.org/pdf/1406.1512",
+    "license_note": "Openly accessible from arXiv; the paper-specific license should be checked on the arXiv record before redistribution."
+  }
+]

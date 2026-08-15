@@ -1,0 +1,21 @@
+[
+  {
+    "gap_id": "gap-endpoint-conditioned-multipath-001",
+    "status": "candidate_supported_in_seed_corpus",
+    "problem": "当前种子证据分别支持生成式转移路径、晶体原子输运生成、LGPS 协同迁移和 IDPP/NEB 初路径，但尚未形成针对周期性固态电解质的端点条件多路径生成、独立路径去重及 ML势—DFT 分级核验的统一证据链。",
+    "supporting_evidence_ids": [
+      "ev-concerted-1",
+      "pdf-idpp-2014-bbcb36dc62f1b802",
+      "ev-liflow-1",
+      "ev-miyagawa-1",
+      "pdf-pathflow-2022-ecdd992d7e874d7a"
+    ],
+    "missing_or_conflicting_evidence": "缺少在同一公开基准上对线性插值、IDPP 与生成式多路径初猜进行等预算比较的证据；也缺少对协同路径覆盖率、NEB 收敛率和 DFT 能垒排序一致性的联合报告。",
+    "novelty_basis": "这是当前小规模种子语料内的候选缺失连接，不是领域级查新结论；必须通过 Sciverse 扩展检索和引文追溯复核。",
+    "operability": "可在 LGPS 小体系上先生成多路径，并使用几何规则、公开机器学习势、ML-NEB 和少量 DFT-NEB 分级验证。",
+    "falsifiable_hypothesis": "相同 DFT-NEB 预算下，端点条件生成模型能够获得不少于 IDPP 的低能路径覆盖，并提高独立可收敛路径数量。",
+    "suggested_validation": "冻结端点、超胞、图像数和 DFT 预算；比较线性插值、IDPP 与条件生成模型的有效率、独立路径数、NEB 收敛率、最低能垒覆盖、DFT 调用次数和墙钟时间。",
+    "evidence_completeness": 1.0,
+    "score": null
+  }
+]

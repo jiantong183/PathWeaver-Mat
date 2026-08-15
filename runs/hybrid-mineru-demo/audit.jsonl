@@ -1,0 +1,7 @@
+{"details": {"candidates": 17, "mode": "hybrid"}, "node": "retrieval", "status": "completed", "timestamp": "2026-08-11T09:42:19.321955+00:00"}
+{"details": {"included": 14, "unique": 15}, "node": "deduplicate_and_screen", "status": "completed", "timestamp": "2026-08-11T09:42:19.323955+00:00"}
+{"details": {"added_evidence": 6, "documents": [{"added_evidence": 3, "doc_id": "pathflow-2022"}, {"added_evidence": 3, "doc_id": "idpp-2014"}], "matched_papers": 2}, "node": "pdf_parse_cache_enrichment", "status": "completed", "timestamp": "2026-08-11T09:42:19.331960+00:00"}
+{"details": {"evidence": 22, "facts": 19}, "node": "extract_and_normalize", "status": "completed", "timestamp": "2026-08-11T09:42:19.334962+00:00"}
+{"details": {"gaps": 1}, "node": "gap_generation", "status": "completed", "timestamp": "2026-08-11T09:42:19.335953+00:00"}
+{"details": {"results": [{"evidence_completeness": 1.0, "gap_id": "gap-endpoint-conditioned-multipath-001", "gate": 0.75, "missing_evidence_ids": [], "passed": true}]}, "node": "evidence_verification", "status": "completed", "timestamp": "2026-08-11T09:42:19.335953+00:00"}
+{"details": {"report_sha256": "92915938f34e9d6a69d87acea0396d0ea11a931f72caed067cb936cfa63b8332"}, "node": "report_generation", "status": "completed", "timestamp": "2026-08-11T09:42:19.335953+00:00"}

@@ -1,0 +1,47 @@
+{
+  "project": "PathWeaver-Mat",
+  "demo_version": "0.4.0",
+  "started_at": "2026-08-11T09:42:19.321955+00:00",
+  "completed_at": "2026-08-11T09:42:19.336955+00:00",
+  "question": "LGPS 类硫化物固态电解质中的协同锂离子迁移路径及其 NEB/MLMD 模拟方法存在哪些证据冲突和研究空白？",
+  "mode": "hybrid",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "config_path": "config/demo.json",
+  "config_sha256": "4db63c35eafd0d1853c4edc678b58a08029d0122ca57993677ef61b93167ae99",
+  "profile_id": "solid_electrolyte_ion_migration",
+  "profile_name": "固态电解质离子迁移与模拟方法",
+  "profile_path": "config/profiles/solid_electrolyte_ion_migration.json",
+  "profile_sha256": "0a07648ce650478e7c13d594298259db729adc067884346761bcb6ef5d0f0cd7",
+  "corpus_path": "data/seed_corpus.jsonl",
+  "corpus_sha256": "eb6d782c9363644940856f9518d47cae95bedefb457e2c71d0fafdbd5ac8761d",
+  "parsed_root": "external_cache_not_in_submission",
+  "pdf_enrichment": {
+    "matched_papers": 2,
+    "added_evidence": 6,
+    "documents": [
+      {
+        "doc_id": "pathflow-2022",
+        "added_evidence": 3
+      },
+      {
+        "doc_id": "idpp-2014",
+        "added_evidence": 3
+      }
+    ]
+  },
+  "counts": {
+    "retrieved": 17,
+    "included": 14,
+    "evidence": 22,
+    "facts": 19,
+    "gaps": 1
+  },
+  "limitations": [
+    "Offline seed corpus is curated and small; Sciverse retrieval is budget-limited; neither is a systematic review.",
+    "Sciverse rule-extracted facts require manual review before use as scientific claims.",
+    "No LLM inference, NEB, ML-potential, or DFT result is claimed in the current Demo.",
+    "PDF caches record the actual parser backend; pypdf fallback output must not be described as MinerU output."
+  ],
+  "submission_sanitization": "Local absolute paths replaced; scientific counts and historical hashes retained."
+}

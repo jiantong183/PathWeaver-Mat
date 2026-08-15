@@ -1,0 +1,9 @@
+{
+  "project": "PathWeaver-Mat",
+  "demo_version": "0.4.0",
+  "submission_release": "0.4.0-submission.1",
+  "freeze_date": "2026-08-12",
+  "git_commit": null,
+  "git_status_note": "Workspace root was not a Git repository at freeze time.",
+  "training_step": false
+}
