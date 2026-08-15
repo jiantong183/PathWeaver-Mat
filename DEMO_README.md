@@ -21,16 +21,16 @@
 在项目根目录执行：
 
 ```powershell
-python demo/run_demo.py run --mode offline --output demo/runs/offline-demo
+python run_demo.py run --mode offline --output runs/offline-demo
 ```
 
 提交版统一入口（运行前检查、测试、主 profile 与迁移 smoke test）为：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File demo/scripts/run_submission.ps1 -Action all
+powershell -ExecutionPolicy Bypass -File .\scripts\run_submission.ps1 -Action all
 ```
 
-`demo/config/demo.json` 集中记录固定随机种子、检索数量、在线请求超时、筛选阈值、证据门槛和每篇 PDF 最大证据条数。当前管线没有随机模型推理，但仍在入口固定并在 `run_manifest.json` 中记录随机种子，避免后续分支引入未记录的随机性。
+`config/demo.json` 集中记录固定随机种子、检索数量、在线请求超时、筛选阈值、证据门槛和每篇 PDF 最大证据条数。当前管线没有随机模型推理，但仍在入口固定并在 `run_manifest.json` 中记录随机种子，避免后续分支引入未记录的随机性。
 
 默认问题为：
 
@@ -38,10 +38,10 @@ powershell -ExecutionPolicy Bypass -File demo/scripts/run_submission.ps1 -Action
 
 ### 2.1 切换材料领域 profile
 
-默认配置为 `demo/config/profiles/solid_electrolyte_ion_migration.json`。高熵合金迁移性验证使用同一套 Python 管线：
+默认配置为 `config/profiles/solid_electrolyte_ion_migration.json`。高熵合金迁移性验证使用同一套 Python 管线：
 
 ```powershell
-python demo/run_demo.py run --mode offline --profile config/profiles/high_entropy_alloy_mechanical_properties.json --output demo/runs/hea-profile-smoke
+python run_demo.py run --mode offline --profile config/profiles/high_entropy_alloy_mechanical_properties.json --output runs/hea-profile-smoke
 ```
 
 新增领域时复制一个 profile，并填写科学问题、语料路径、检索扩展、筛选词、证据词、材料别名、单位映射、保守事实规则和证据约束 Gap。无需修改 `pipeline.py`、`retrieval.py` 或 `pdf_parser.py`。领域 profile 负责“材料语义”，通用管线负责“检索—解析—证据—审计—报告”。
@@ -61,35 +61,35 @@ python demo/run_demo.py run --mode offline --profile config/profiles/high_entrop
 
 ## 3. 配置 Sciverse
 
-1. 复制 `demo/.env.example` 为 `demo/.env`。
+1. 复制 `.env.example` 为 `.env`。
 2. 将 `SCIVERSE_API_TOKEN` 的占位值替换为本地真实 Token。
 3. 不要把 `.env` 提交到仓库，也不要在日志或聊天中粘贴 Token。
 
 连通性检查：
 
 ```powershell
-python demo/run_demo.py sciverse-smoke --env-file demo/.env
+python run_demo.py sciverse-smoke --env-file .env
 ```
 
 真实检索样例：
 
 ```powershell
-python demo/run_demo.py run --mode sciverse --env-file demo/.env --output demo/runs/sciverse-smoke
+python run_demo.py run --mode sciverse --env-file .env --output runs/sciverse-smoke
 ```
 
 推荐的混合闭环（离线种子保证证据门，Sciverse 扩展真实检索）：
 
 ```powershell
-python demo/run_demo.py run --mode hybrid --env-file demo/.env --output demo/runs/hybrid-demo
+python run_demo.py run --mode hybrid --env-file .env --output runs/hybrid-demo
 ```
 
 后续开发可直接重放已保存的候选，不重复消耗在线额度：
 
 ```powershell
-python demo/run_demo.py run --mode hybrid --replay-search-results demo/runs/hybrid-demo/search_results.jsonl --output demo/runs/hybrid-replay
+python run_demo.py run --mode hybrid --replay-search-results runs/hybrid-demo/search_results.jsonl --output runs/hybrid-replay
 ```
 
-Demo 默认只请求 10 个在线结果，以控制试用额度；可在 `demo/config/demo.json` 的 `sciverse_top_k` 中调整。
+Demo 默认只请求 10 个在线结果，以控制试用额度；可在 `config/demo.json` 的 `sciverse_top_k` 中调整。
 
 Sciverse 接口实现遵循官方示例：
 
@@ -102,7 +102,7 @@ Sciverse 接口实现遵循官方示例：
 ## 4. 测试
 
 ```powershell
-python -m unittest discover -s demo/tests -v
+python -m unittest discover -s tests -v
 ```
 
 基础离线运行只使用 Python 标准库；完整测试中的 PDF fixture 需要 `pypdf==6.10.0` 与 `reportlab==4.4.9`。MinerU 和查看器依赖分别独立管理，不属于基础离线闭环的强制依赖。
@@ -112,14 +112,14 @@ python -m unittest discover -s demo/tests -v
 下载两篇开放获取样例（PDF 与全文缓存默认不进入 Git）：
 
 ```powershell
-pwsh -File demo/scripts/download_open_pdfs.ps1
+powershell -ExecutionPolicy Bypass -File .\scripts\download_open_pdfs.ps1
 ```
 
 生成页码、章节、chunk 和哈希缓存：
 
 ```powershell
-python demo/run_demo.py parse-pdf --input demo/data/pdfs/pathflow-2022.pdf --doc-id pathflow-2022 --backend auto
-python demo/run_demo.py parse-pdf --input demo/data/pdfs/idpp-2014.pdf --doc-id idpp-2014 --backend auto
+python run_demo.py parse-pdf --input data/pdfs/pathflow-2022.pdf --doc-id pathflow-2022 --backend auto
+python run_demo.py parse-pdf --input data/pdfs/idpp-2014.pdf --doc-id idpp-2014 --backend auto
 ```
 
 `--backend auto` 会优先调用当前 MinerU CLI：
@@ -138,36 +138,36 @@ mineru -p <input_path> -o <output_path> -b pipeline
 接入 PDF 证据后的混合闭环：
 
 ```powershell
-python demo/run_demo.py run --mode hybrid --replay-search-results demo/runs/hybrid-demo/search_results.jsonl --parsed-root demo/data/parsed --output demo/runs/hybrid-pdf-demo
+python run_demo.py run --mode hybrid --replay-search-results runs/hybrid-demo/search_results.jsonl --parsed-root data/parsed --output runs/hybrid-pdf-demo
 ```
 
 ### 5.1 MinerU 独立环境
 
-MinerU 安装在 `demo/.venv-mineru`，不修改基础 Demo 的 Python 环境。官方完整依赖安装方式为：
+MinerU 安装在 `.venv-mineru`，不修改基础 Demo 的 Python 环境。官方完整依赖安装方式为：
 
 ```powershell
-python -m venv demo/.venv-mineru
-demo/.venv-mineru/Scripts/python.exe -m pip install uv
-demo/.venv-mineru/Scripts/uv.exe pip install --python demo/.venv-mineru/Scripts/python.exe --upgrade "mineru[all]"
+python -m venv .venv-mineru
+.venv-mineru/Scripts/python.exe -m pip install uv
+.venv-mineru/Scripts/uv.exe pip install --python .venv-mineru/Scripts/python.exe --upgrade "mineru[all]"
 ```
 
 本项目根目录包含中文字符。MinerU pipeline 依赖的原生 FastText 在 Windows 下不能从中文路径打开 `lid.176.ftz`。请使用包装脚本，它会临时映射一个纯 ASCII 盘符、以 Python 模块方式启动 MinerU，并在结束后解除映射：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File demo/scripts/run_mineru_demo.ps1
+powershell -ExecutionPolicy Bypass -File .\scripts\run_mineru_demo.ps1
 ```
 
-包装脚本显式使用 `pipeline` 后端，避免 MinerU 3.4.4 默认的 `hybrid-engine` 带来额外资源和复现差异。默认输出为 `demo/data/parsed-mineru/pathflow-2022`。
+包装脚本显式使用 `pipeline` 后端，避免 MinerU 3.4.4 默认的 `hybrid-engine` 带来额外资源和复现差异。默认输出为 `data/parsed-mineru/pathflow-2022`。
 
 接入 MinerU 缓存后的闭环：
 
 ```powershell
-python demo/run_demo.py run --mode hybrid --replay-search-results demo/runs/hybrid-demo/search_results.jsonl --parsed-root demo/data/parsed-mineru --output demo/runs/hybrid-mineru-demo
+python run_demo.py run --mode hybrid --replay-search-results runs/hybrid-demo/search_results.jsonl --parsed-root data/parsed-mineru --output runs/hybrid-mineru-demo
 ```
 
 当前两篇样例均已由 MinerU 3.4.4 pipeline 实际解析：PathFlow 为 11/11 页非空、56,190 字符、85 个页级 chunk，结构化列表包含 47 个公式、3 个 chart 和 1 个 table；IDPP 为 14/14 页非空、26,778 字符、35 个页级 chunk，结构化列表包含 5 个公式、4 个 image、2 个 chart 和 1 个 table。解析适配器会纳入图注、表注、脚注和列表，并排除页码与页脚；比较性图表证据会获得排序加分。IDPP FIG. 3 已进入最终证据链，摘录明确保留“IDPP path…continuous…equal spacing”。抽查两篇的首页、公式或全图页和参考文献末页，阅读顺序与版面框无明显错位。该结果是解析可行性记录，不等同于系统性抽取准确率评测。
 
-样例 PDF 的来源与再分发说明见 `demo/data/pdfs/sources.json`。两篇均保留早期 pypdf 基线缓存和当前 MinerU 缓存；manifest 必须用于区分实际后端。
+样例 PDF 的来源与再分发说明见 `data/pdfs/sources.json`。两篇均保留早期 pypdf 基线缓存和当前 MinerU 缓存；manifest 必须用于区分实际后端。
 
 ## 6. 当前边界
 
@@ -186,7 +186,7 @@ python demo/run_demo.py run --mode hybrid --replay-search-results demo/runs/hybr
 查看器读取 `hybrid-mineru-demo` 和 `data/parsed-mineru` 生成的静态快照，不会在页面运行时调用 Sciverse：
 
 ```powershell
-pwsh -File demo/scripts/start_viewer.ps1
+powershell -ExecutionPolicy Bypass -File .\scripts\start_viewer.ps1
 ```
 
 默认本地地址为 `http://localhost:3000`。界面支持：
@@ -198,24 +198,24 @@ pwsh -File demo/scripts/start_viewer.ps1
 - Research Gap 支撑证据联动与核验协议展开；
 - 文献事实、规则抽取待复核项和待验证假设的视觉区分。
 
-详细说明见 `demo/viewer/README.md`。
+详细说明见 `viewer/README.md`。
 
-源码提交包同时提供 GitHub Pages 静态发布工作流。将 `submission/source_code` 作为公开仓库根目录推送后，在仓库 Pages 设置中选择 GitHub Actions，即可由 `main` 分支自动发布查看器；该过程只发布冻结静态快照，不调用 Sciverse。
+公开仓库同时提供 GitHub Pages 静态发布工作流。在仓库 Pages 设置中选择 GitHub Actions，即可由 `main` 分支自动发布查看器；该过程只发布冻结静态快照，不调用 Sciverse。
 
 ## 8. 人工金标准与真实指标
 
 固态电解质主案例已经生成第一版人工标注池：15 篇去重候选文献、19 条事实/事实候选和 22 个证据对象。运行：
 
 ```powershell
-python demo/gold_standard/prepare_gold_set.py
-python demo/gold_standard/evaluate_gold_set.py
+python gold_standard/prepare_gold_set.py
+python gold_standard/evaluate_gold_set.py
 ```
 
-标注协议、CSV/JSONL 和可编辑 Excel 工作簿见 `demo/gold_standard` 与项目根目录 `outputs/gold-standard-v01`。系统结果只作为预标注；仅 `label_status=adjudicated` 的记录参与指标。当前尚无人工仲裁结果，因此评测输出为 `insufficient_adjudicated_labels`，Precision、Recall、F1、nDCG 和证据定位准确率均保持空值，不作为实验结果。
+标注协议、CSV/JSONL 和评测脚本见 `gold_standard`。系统结果只作为预标注；仅 `label_status=adjudicated` 的记录参与指标。当前尚无人工仲裁结果，因此评测输出为 `insufficient_adjudicated_labels`，Precision、Recall、F1、nDCG 和证据定位准确率均保持空值，不作为实验结果。
 
 ## 9. 训练与提交边界
 
 - 当前基本任务 Demo 没有模型训练步骤，不包含训练代码、权重或训练指标；不得将路线 B Proposal 描述成已训练模型。
-- `submission/source_code` 由白名单脚本生成，排除 `.env`、虚拟环境、`node_modules`、PDF、解析缓存和构建产物。
+- 公开源码由白名单脚本生成，排除 `.env`、虚拟环境、`node_modules`、PDF、解析缓存和构建产物。
 - 提交包保留一份脱敏的冻结运行样例，供检查 17/14/22/19/1 的主案例结果；离线复现不依赖 Sciverse Token。
 - PathWeaver-Mat 团队自研代码采用 MIT License（Copyright (c) 2026 PathWeaver-Mat Contributors）。该许可证不覆盖论文原文、证据摘录、Sciverse 数据、MinerU、第三方依赖或外部数据库内容；相关资源仍服从各自许可证和服务条款。
